@@ -1,0 +1,27 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Día</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Mi Día</h1>
+      <div class="clock" id="clock"></div>
+
+      <div class="task-input">
+        <input id="taskInput" type="text" placeholder="Escribe una tarea..." />
+        <button class="add-btn" onclick="addTask()">Agregar</button>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <div class="quote" id="quote"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
